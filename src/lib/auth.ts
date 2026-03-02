@@ -3,6 +3,10 @@ import { drizzleAdapter } from "better-auth/adapters/drizzle";
 import { db } from "@/db"; // your drizzle instance
 import * as schema from "@/db/schema"
 export const auth = betterAuth({
+    trustedOrigins: [
+    "http://localhost:3001",
+    "https://a4efa45deed7.ngrok-free.app" // ajoute ton ngrok
+  ],
     socialProviders: {
         github: { 
             clientId: process.env.GITHUB_CLIENT_ID as string, 
