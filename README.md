@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -34,3 +35,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+=======
+# Meet-with-agents
+Meet With Agents is a SaaS app built with Next.js, TypeScript, OpenAI, Inngest, Drizzle ORM, Neon DB, and Stream SDK. Users can create custom AI agents and hold real-time meetings with them. The platform generates automatic transcriptions, smart summaries, session recordings, and enables post-meeting chat in a scalable full-stack architecture.
+>>>>>>> 744202b7aac3aa2c281f9b8dc7da9f095ff5e928
